@@ -1,0 +1,20 @@
+{
+  "name": "dep-rank",
+  "version": "0.1.0",
+  "description": "PageRank-based dependency criticality analyzer for TypeScript/JavaScript projects",
+  "type": "module",
+  "bin": {
+    "dep-rank": "./src/cli.js",
+    "dep-rank-mcp": "./src/mcp-server.js"
+  },
+  "scripts": {
+    "cli": "node src/cli.js",
+    "mcp": "node src/mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@typescript-eslint/typescript-estree": "^8.0.0",
+    "commander": "^12.0.0",
+    "typescript": "^5.0.0"
+  }
+}
